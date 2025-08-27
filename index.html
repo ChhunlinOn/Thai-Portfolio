@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BUN THAI - Construction Professional</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      .hexagon {
+        width: 120px;
+        height: 104px;
+        position: relative;
+        margin: 52px auto;
+        background-size: cover;
+        background-position: center;
+      }
+
+      .hexagon:before,
+      .hexagon:after {
+        content: "";
+        position: absolute;
+        width: 0;
+        border-left: 60px solid transparent;
+        border-right: 60px solid transparent;
+      }
+
+      .hexagon:before {
+        bottom: 100%;
+      }
+
+      .hexagon:after {
+        top: 100%;
+      }
+
+      .hexagon-content {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        text-align: center;
+        color: #1f2937;
+        font-weight: bold;
+      }
+
+      .gear {
+        width: 60px;
+        height: 60px;
+        border: 3px solid #6b7280;
+        border-radius: 50%;
+        position: relative;
+      }
+      .gear:before {
+        content: "";
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 20px;
+        height: 20px;
+        border: 3px solid #6b7280;
+        border-radius: 50%;
+      }
+      .dotted-bg {
+        background-image: radial-gradient(circle, #4b5563 1px, transparent 1px);
+        background-size: 20px 20px;
+      }
+    </style>
+  </head>
+  <body class="bg-gray-800 text-white font-sans">
+    <!-- Navigation -->
+    <nav class="bg-gray-900 p-4 fixed top-0 left-0 right-0 z-50">
+      <div class="max-w-7xl mx-auto flex justify-between items-center">
+        <!-- Changed logo to person name with large yellow font -->
+        <div class="text-3xl font-bold text-yellow-400">BUN THAI</div>
+
+        <!-- Added mobile menu button and made navigation responsive -->
+        <div class="md:hidden">
+          <button
+            id="mobile-menu-button"
+            class="text-yellow-400 hover:text-white focus:outline-none"
+          >
+            <svg
+              class="w-6 h-6"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"
+              ></path>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Made desktop menu responsive and removed search button -->
+        <div id="desktop-menu" class="hidden md:flex space-x-8">
+          <a href="#intro" class="hover:text-yellow-400 transition-colors"
+            >INTRO</a
+          >
+          <a href="#education" class="hover:text-yellow-400 transition-colors"
+            >EDUCATION</a
+          >
+          <a href="#projects" class="hover:text-yellow-400 transition-colors"
+            >PROJECTS</a
+          >
+          <a href="#experience" class="hover:text-yellow-400 transition-colors"
+            >EXPERIENCE</a
+          >
+          <a href="#contact" class="hover:text-yellow-400 transition-colors"
+            >CONTACT</a
+          >
+        </div>
+      </div>
+
+      <!-- Added mobile menu dropdown -->
+      <div id="mobile-menu" class="md:hidden hidden mt-4 space-y-2">
+        <a
+          href="#intro"
+          class="block py-2 px-4 hover:bg-gray-800 hover:text-yellow-400 transition-colors"
+          >INTRO</a
+        >
+        <a
+          href="#education"
+          class="block py-2 px-4 hover:bg-gray-800 hover:text-yellow-400 transition-colors"
+          >EDUCATION</a
+        >
+        <a
+          href="#projects"
+          class="block py-2 px-4 hover:bg-gray-800 hover:text-yellow-400 transition-colors"
+          >PROJECTS</a
+        >
+        <a
+          href="#experience"
+          class="block py-2 px-4 hover:bg-gray-800 hover:text-yellow-400 transition-colors"
+          >EXPERIENCE</a
+        >
+        <a
+          href="#contact"
+          class="block py-2 px-4 hover:bg-gray-800 hover:text-yellow-400 transition-colors"
+          >CONTACT</a
+        >
+      </div>
+    </nav>
+
+    <!-- Hero/Intro Section -->
+    <section
+      id="intro"
+      class="dotted-bg min-h-screen flex items-center relative overflow-hidden pt-20"
+    >
+      <!-- Decorative gears -->
+      <div class="absolute top-20 right-20 gear opacity-30"></div>
+      <div class="absolute bottom-32 left-32 gear opacity-20"></div>
+      <div class="absolute top-1/2 right-1/4 gear opacity-25"></div>
+
+      <div
+        class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-12 items-center"
+      >
+        <div>
+          <h1 class="text-6xl font-bold mb-4">
+            <span class="text-yellow-400">HI I'M</span><br />
+            <span class="text-white">BUN THAI</span>
+          </h1>
+          <div
+            class="bg-yellow-400 text-gray-900 px-6 py-2 inline-block font-bold mb-6"
+          >
+            CONSTRUCTION PROFESSIONAL
+          </div>
+          <div class="space-y-4 mb-8">
+            <div class="flex items-center space-x-3">
+              <div class="w-3 h-3 bg-yellow-400 transform rotate-45"></div>
+              <span>4+ YEARS EXPERIENCE</span>
+            </div>
+            <div class="flex items-center space-x-3">
+              <div class="w-3 h-3 bg-yellow-400 transform rotate-45"></div>
+              <span>LICENSED & INSURED</span>
+            </div>
+            <div class="flex items-center space-x-3">
+              <div class="w-3 h-3 bg-yellow-400 transform rotate-45"></div>
+              <span>QUALITY CRAFTSMANSHIP</span>
+            </div>
+          </div>
+          <button
+            class="bg-yellow-400 text-gray-900 px-8 py-3 font-bold hover:bg-yellow-300 transition-colors"
+          >
+            VIEW MY WORK
+          </button>
+        </div>
+        <div class="relative">
+          <!-- Set image to 300px width on small screens while keeping responsive behavior -->
+          <img
+            src="./img/bunthai.png"
+            alt="John Smith - Construction Professional"
+            class="w-80 md:w-full md:max-w-md mx-auto shadow-2xl object-contain aspect-square"
+          />
+          <!-- Hexagonal service icons -->
+          <div class="absolute -top-8 -right-8">
+            <div
+              class="hexagon relative bg-[url('./img/9xzdwua_etc.jpg')] bg-cover rounded-full overflow-hidden"
+            >
+              <!-- black blur overlay -->
+              <div class="absolute inset-0 bg-black/50 "></div>
+
+              <!-- content -->
+              <div class="hexagon-content relative z-10">
+                <div class="text-2xl">🔧</div>
+                <div class="text-xs text-white">REPAIR</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="absolute -bottom-8 -left-8">
+            <div
+              class="hexagon relative bg-[url('./img/crane.jpg')] bg-cover rounded-full overflow-hidden"
+            >
+              <!-- black blur overlay -->
+              <div class="absolute inset-0 bg-black/50 "></div>
+
+              <!-- content -->
+              <div class="hexagon-content relative z-10">
+                <div class="text-2xl">🏗️</div>
+                <div class="text-xs text-white">BUILD</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="absolute top-1/2 -right-16">
+            <div
+              class="hexagon relative bg-[url('./img/images.jpeg')] bg-cover rounded-full overflow-hidden"
+            >
+              <!-- black blur overlay -->
+              <div class="absolute inset-0 bg-black/50 "></div>
+
+              <!-- content -->
+              <div class="hexagon-content relative z-10">
+                <div class="text-2xl">⚡</div>
+                <div class="text-xs text-white">QUANTITY SURVEYOR</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="py-20 bg-gray-900">
+      <div class="max-w-7xl mx-auto px-4">
+        <h2 class="text-5xl font-bold text-center mb-16">
+          <span class="text-yellow-400">MY</span>
+          <span class="text-white">EDUCATION</span>
+        </h2>
+        <div class="grid md:grid-cols-2 gap-8">
+          <div class="bg-gray-800 p-8 border-l-4 border-yellow-400">
+            <h3 class="text-2xl font-bold text-yellow-400 mb-2">
+              Construction Management
+            </h3>
+            <p class="text-gray-300 mb-2">State University - 2005</p>
+            <p class="text-gray-400">
+              Bachelor's degree in Construction Management with focus on project
+              planning, safety protocols, and building codes.
+            </p>
+          </div>
+          <div class="bg-gray-800 p-8 border-l-4 border-yellow-400">
+            <h3 class="text-2xl font-bold text-yellow-400 mb-2">
+              Electrical Certification
+            </h3>
+            <p class="text-gray-300 mb-2">Technical Institute - 2006</p>
+            <p class="text-gray-400">
+              Licensed electrician certification covering residential and
+              commercial electrical systems.
+            </p>
+          </div>
+          <div class="bg-gray-800 p-8 border-l-4 border-yellow-400">
+            <h3 class="text-2xl font-bold text-yellow-400 mb-2">
+              OSHA Safety Training
+            </h3>
+            <p class="text-gray-300 mb-2">Safety Council - 2020</p>
+            <p class="text-gray-400">
+              30-hour OSHA certification for construction safety and hazard
+              prevention.
+            </p>
+          </div>
+          <div class="bg-gray-800 p-8 border-l-4 border-yellow-400">
+            <h3 class="text-2xl font-bold text-yellow-400 mb-2">
+              Plumbing License
+            </h3>
+            <p class="text-gray-300 mb-2">State Board - 2008</p>
+            <p class="text-gray-400">
+              Master plumber license for residential and commercial plumbing
+              installations and repairs.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 dotted-bg relative">
+      <div class="absolute top-10 left-10 gear opacity-20"></div>
+      <div class="absolute bottom-20 right-20 gear opacity-25"></div>
+
+      <div class="max-w-7xl mx-auto px-4">
+        <h2 class="text-5xl font-bold text-center mb-16">
+          <span class="text-yellow-400">FEATURED</span>
+          <span class="text-white">PROJECTS</span>
+        </h2>
+        <div class="grid md:grid-cols-3 gap-8">
+          <div class="bg-gray-800 rounded-lg overflow-hidden shadow-xl">
+            <img
+              src="./img/1520213008190.jpeg"
+              alt="Kitchen Renovation"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-6">
+              <h3 class="text-xl font-bold text-yellow-400 mb-2">
+                Modern Kitchen Renovation
+              </h3>
+              <p class="text-gray-400 mb-4">
+                Complete kitchen remodel including custom cabinets, granite
+                countertops, and modern appliances.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-4">
+                <span
+                  class="bg-yellow-400 text-gray-900 px-2 py-1 text-xs font-bold"
+                  >PLUMBING</span
+                >
+                <span
+                  class="bg-yellow-400 text-gray-900 px-2 py-1 text-xs font-bold"
+                  >ELECTRICAL</span
+                >
+                <span
+                  class="bg-yellow-400 text-gray-900 px-2 py-1 text-xs font-bold"
+                  >CARPENTRY</span
+                >
+              </div>
+              <!-- Updated download button to link to existing PDF file -->
+              <a
+                href="./pdf/chhunlinon.pdf"
+                download="chhunlinon.pdf"
+                class="bg-yellow-400 text-gray-900 px-4 py-2 text-sm font-bold hover:bg-yellow-300 transition-colors w-full inline-block text-center"
+              >
+                DOWNLOAD PROJECT PDF
+              </a>
+            </div>
+          </div>
+          <div class="bg-gray-800 rounded-lg overflow-hidden shadow-xl">
+            <img
+              src="./img/best-affordable-house-main.jpg"
+              alt="Bathroom Renovation"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-6">
+              <h3 class="text-xl font-bold text-yellow-400 mb-2">
+                Luxury Bathroom Remodel
+              </h3>
+              <p class="text-gray-400 mb-4">
+                High-end bathroom renovation with walk-in shower, heated floors,
+                and custom vanity.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-4">
+                <span
+                  class="bg-yellow-400 text-gray-900 px-2 py-1 text-xs font-bold"
+                  >PLUMBING</span
+                >
+                <span
+                  class="bg-yellow-400 text-gray-900 px-2 py-1 text-xs font-bold"
+                  >TILING</span
+                >
+                <span
+                  class="bg-yellow-400 text-gray-900 px-2 py-1 text-xs font-bold"
+                  >ELECTRICAL</span
+                >
+              </div>
+              <!-- Updated download button to link to existing PDF file -->
+              <a
+                href="./pdf/chhunlinon.pdf"
+                download="chhunlinon.pdf"
+                class="bg-yellow-400 text-gray-900 px-4 py-2 text-sm font-bold hover:bg-yellow-300 transition-colors w-full inline-block text-center"
+              >
+                DOWNLOAD PROJECT PDF
+              </a>
+            </div>
+          </div>
+          <div class="bg-gray-800 rounded-lg overflow-hidden shadow-xl">
+            <img
+              src="./img/f28c7d67aec63c6f35a14a539d0d57c1.jpg"
+              alt="Home Addition"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-6">
+              <h3 class="text-xl font-bold text-yellow-400 mb-2">
+                Two-Story Addition
+              </h3>
+              <p class="text-gray-400 mb-4">
+                Complete home addition including foundation, framing, roofing,
+                and interior finishing.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-4">
+                <span
+                  class="bg-yellow-400 text-gray-900 px-2 py-1 text-xs font-bold"
+                  >FOUNDATION</span
+                >
+                <span
+                  class="bg-yellow-400 text-gray-900 px-2 py-1 text-xs font-bold"
+                  >FRAMING</span
+                >
+                <span
+                  class="bg-yellow-400 text-gray-900 px-2 py-1 text-xs font-bold"
+                  >ROOFING</span
+                >
+              </div>
+              <!-- Updated download button to link to existing PDF file -->
+              <a
+                href="./pdf/chhunlinon.pdf"
+                download="chhunlinon.pdf"
+                class="bg-yellow-400 text-gray-900 px-4 py-2 text-sm font-bold hover:bg-yellow-300 transition-colors w-full inline-block text-center"
+              >
+                DOWNLOAD PROJECT PDF
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-20 bg-gray-900">
+      <div class="max-w-7xl mx-auto px-4">
+        <h2 class="text-5xl font-bold text-center mb-16">
+          <span class="text-yellow-400">WORK</span>
+          <span class="text-white">EXPERIENCE</span>
+        </h2>
+        <div class="space-y-8">
+          <div class="flex items-start space-x-6">
+            <div
+              class="bg-yellow-400 text-gray-900 px-4 py-2 font-bold text-sm"
+            >
+              2018 - PRESENT
+            </div>
+            <div class="flex-1">
+              <h3 class="text-2xl font-bold text-yellow-400 mb-2">
+                Senior Construction Contractor
+              </h3>
+              <p class="text-gray-300 mb-2">Smith Construction LLC</p>
+              <p class="text-gray-400">
+                Lead contractor managing residential and commercial construction
+                projects. Oversee teams of 5-10 workers, ensure quality
+                standards, and maintain client relationships.
+              </p>
+            </div>
+          </div>
+          <div class="flex items-start space-x-6">
+            <div
+              class="bg-yellow-400 text-gray-900 px-4 py-2 font-bold text-sm"
+            >
+              2012 - 2018
+            </div>
+            <div class="flex-1">
+              <h3 class="text-2xl font-bold text-yellow-400 mb-2">
+                Project Manager
+              </h3>
+              <p class="text-gray-300 mb-2">BuildRight Construction</p>
+              <p class="text-gray-400">
+                Managed multiple construction projects simultaneously,
+                coordinated with subcontractors, and ensured projects were
+                completed on time and within budget.
+              </p>
+            </div>
+          </div>
+          <div class="flex items-start space-x-6">
+            <div
+              class="bg-yellow-400 text-gray-900 px-4 py-2 font-bold text-sm"
+            >
+              2008 - 2012
+            </div>
+            <div class="flex-1">
+              <h3 class="text-2xl font-bold text-yellow-400 mb-2">
+                Skilled Tradesman
+              </h3>
+              <p class="text-gray-300 mb-2">Metro Construction Group</p>
+              <p class="text-gray-400">
+                Specialized in electrical, plumbing, and carpentry work. Gained
+                expertise in multiple trades and developed problem-solving
+                skills for complex construction challenges.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 dotted-bg relative">
+      <div class="absolute top-20 right-32 gear opacity-30"></div>
+      <div class="absolute bottom-20 left-20 gear opacity-20"></div>
+
+      <div class="max-w-4xl mx-auto px-4 text-center">
+        <h2 class="text-5xl font-bold mb-8">
+          <span class="text-yellow-400">GET IN</span>
+          <span class="text-white">TOUCH</span>
+        </h2>
+        <p class="text-xl text-gray-300 mb-12">
+          Ready to start your next construction project? Let's discuss how I can
+          help bring your vision to life.
+        </p>
+
+        <div class="grid md:grid-cols-3 gap-8 mb-12">
+          <div class="text-center">
+            <div
+              class="bg-yellow-400 text-gray-900 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4"
+            >
+              <span class="text-2xl">📞</span>
+            </div>
+            <h3 class="text-xl font-bold text-yellow-400 mb-2">Phone</h3>
+            <p class="text-gray-300">(555) 123-4567</p>
+          </div>
+          <div class="text-center">
+            <div
+              class="bg-yellow-400 text-gray-900 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4"
+            >
+              <span class="text-2xl">✉️</span>
+            </div>
+            <h3 class="text-xl font-bold text-yellow-400 mb-2">Email</h3>
+            <p class="text-gray-300">john@smithconstruction.com</p>
+          </div>
+          <div class="text-center">
+            <div
+              class="bg-yellow-400 text-gray-900 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4"
+            >
+              <span class="text-2xl">📍</span>
+            </div>
+            <h3 class="text-xl font-bold text-yellow-400 mb-2">Location</h3>
+            <p class="text-gray-300">Metro City Area</p>
+          </div>
+        </div>
+
+        <button
+          class="bg-yellow-400 text-gray-900 px-12 py-4 text-xl font-bold hover:bg-yellow-300 transition-colors"
+        >
+          REQUEST QUOTE
+        </button>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 py-8">
+      <div class="max-w-7xl mx-auto px-4 text-center">
+        <p class="text-gray-400">
+          &copy; 2024 John Smith Construction. All rights reserved. Licensed &
+          Insured.
+        </p>
+      </div>
+    </footer>
+
+    <!-- Removed PDF generation JavaScript since using existing files -->
+    <script>
+      // Mobile menu functionality
+      document
+        .getElementById("mobile-menu-button")
+        .addEventListener("click", function () {
+          const mobileMenu = document.getElementById("mobile-menu");
+          mobileMenu.classList.toggle("hidden");
+        });
+
+      // Close mobile menu when clicking on a link
+      document.querySelectorAll("#mobile-menu a").forEach((link) => {
+        link.addEventListener("click", function () {
+          document.getElementById("mobile-menu").classList.add("hidden");
+        });
+      });
+
+      // Track active section and highlight corresponding menu item
+      function updateActiveMenu() {
+        const sections = document.querySelectorAll("section[id]");
+        const menuLinks = document.querySelectorAll('nav a[href^="#"]');
+
+        let currentSection = "";
+
+        sections.forEach((section) => {
+          const sectionTop = section.offsetTop - 100; // Account for fixed nav
+          const sectionHeight = section.offsetHeight;
+
+          if (
+            window.scrollY >= sectionTop &&
+            window.scrollY < sectionTop + sectionHeight
+          ) {
+            currentSection = section.getAttribute("id");
+          }
+        });
+
+        const lastSection = sections[sections.length - 1];
+        if (
+          window.scrollY + window.innerHeight >=
+          document.documentElement.scrollHeight - 50
+        ) {
+          currentSection = lastSection.getAttribute("id");
+        }
+
+        // Update menu item styles
+        menuLinks.forEach((link) => {
+          const href = link.getAttribute("href").substring(1); // Remove #
+          if (href === currentSection) {
+            link.classList.add("text-yellow-400");
+            link.classList.remove("hover:text-yellow-400");
+          } else {
+            link.classList.remove("text-yellow-400");
+            link.classList.add("hover:text-yellow-400");
+          }
+        });
+      }
+
+      // Listen for scroll events
+      window.addEventListener("scroll", updateActiveMenu);
+
+      // Initial call to set active menu on page load
+      updateActiveMenu();
+    </script>
+  </body>
+</html>
